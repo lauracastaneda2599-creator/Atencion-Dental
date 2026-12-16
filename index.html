@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atención Dental Aguascalientes</title>
+<meta name="claude:search" content="Landing page de venta para una clínica dental en Aguascalientes. Muestra antes y después con deslizador, convenios y promociones en una cinta móvil, tratamientos, proceso de ortodoncia, atención para niños, y dos calendarios para pedir cita presencial o consulta virtual por WhatsApp. Estilo azul brillante y rosa sobre blanco.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1020);--soft:light-dark(#f1f6fe,#121b33);--ink:light-dark(#14213d,#eef2ff);--mut:light-dark(#4b5775,#a9b4d2);--navy:#14213d;--blue:light-dark(#0879e6,#4dabff);--fill:#078dfc;--pink:light-dark(#d42a5f,#ff7a9f);--sky:#6cbcff;--wa:#128c4a;--line:light-dark(#dbe5f3,#24304f);--grad:linear-gradient(100deg,#078dfc,#7a55b5 55%,#d42a5f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:inherit}img{max-width:100%;display:block}button{font:inherit;color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}section{padding:clamp(60px,8vw,104px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px Sora,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}:is(a,button,summary,input,select):focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.wa{background:var(--wa);color:#fff;box-shadow:0 10px 30px -12px #128c4a}.ghost{background:transparent;border:2px solid currentColor}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:62ch}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--grad);color:#fff;overflow:hidden;font:600 15px Sora,sans-serif}
+.run{display:flex;width:max-content;animation:mq 60s linear infinite}.top:hover .run,.mq:hover .run{animation-play-state:paused}
+.run span{padding:12px 28px;white-space:nowrap;position:relative}.run span::after{content:"";position:absolute;right:-3px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#ffffffa0}
+@keyframes mq{to{transform:translateX(-50%)}}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:22px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px/1.1 Sora,sans-serif}.logo img{height:46px;width:auto}.logo small{display:block;font:500 13.5px Sora,sans-serif;color:var(--mut)}
+.links{display:flex;gap:20px;margin-left:auto;font-size:15px}.links a{text-decoration:none;color:var(--mut);white-space:nowrap}.links a:hover{color:var(--blue)}
+nav .btn{min-height:44px;padding:0 18px;font-size:14px;white-space:nowrap}
+@media(max-width:1080px){.links{display:none}nav .btn{margin-left:auto}}
+</style>
+<div class="top" id="inicio"><div class="run" id="promo"></div></div>
+<nav><div class="w">
+  <a class="logo" href="#inicio"><img src="assets/diente.png" alt=""><span>Atención Dental<small>Aguascalientes</small></span></a>
+  <div class="links"><a href="#casos">Antes y después</a><a href="#tratamientos">Tratamientos</a><a href="#ninos">Niños</a><a href="#convenios">Convenios</a><a href="#virtual">Consulta virtual</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></div>
+  <a class="btn wa" href="#agenda">Agendar cita</a>
+</div></nav>
+
+<style>
+.hero{background:var(--fill);color:#fff;padding:clamp(44px,6vw,80px) 0 clamp(52px,7vw,92px);position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;position:relative}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:800}.hero .lead{color:#fff;font-weight:500}.hero .ticks{font-weight:500}
+.chip{display:inline-block;background:#ffffff24;border:1px solid #ffffff55;padding:7px 15px;border-radius:999px;font-size:14px;margin-bottom:22px}
+.ticks{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px}.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:#d42a5f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5L19 7'/%3E%3C/svg%3E") center/13px no-repeat}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ba{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:651/672;background:#000;user-select:none;touch-action:pan-y;box-shadow:0 34px 60px -30px #06366a}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .af{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--p,50%);width:52px;height:52px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 8px 24px #0006;pointer-events:none}
+.ba .tg{position:absolute;bottom:14px;padding:6px 13px;border-radius:999px;font:600 14px Sora,sans-serif;background:#000b;color:#fff;pointer-events:none}.ba .t1{left:14px}.ba .t2{right:14px;background:#d42a5f}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.ba input:focus-visible~.knob{outline:3px solid var(--sky);outline-offset:3px}
+.hint,.cg h3,.cg p{position:relative;z-index:1}
+.hint{font-size:14px;color:#fff;margin:14px 0 0;text-align:center}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero"><div class="w">
+  <div>
+    <span class="chip">Abierto los 7 días · Atendemos urgencias</span>
+    <h1>Da ese cambio en tu sonrisa y en tu salud</h1>
+    <p class="lead">Luce dientes blancos y parejos, recupera los que te faltan y ríete sin taparte la boca. Presencial o desde tu casa, empieza hoy.</p>
+    <ul class="ticks">
+      <li>Convenio para trabajadores de Nissan y Uber, y con la Tarjeta Aguascalientes</li>
+      <li>Descuento de temporada y 3 meses sin intereses, según el tratamiento</li>
+      <li>Consulta virtual: mandas fotos y recibes tus opciones en 24 a 48 horas</li>
+    </ul>
+    <div class="cta"><a class="btn wa" href="#agenda">Quiero mi cita</a><a class="btn ghost" href="#virtual">Consulta virtual</a></div>
+  </div>
+  <div data-ba><div class="ba"><img src="assets/caso4-antes.jpg" alt="Antes: Sonrisa con dientes amarillos"><img class="af" src="assets/caso4-despues.jpg" alt="Después: Sonrisa blanca y pareja"><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después"><div class="bar"></div><span class="tg t1">Antes</span><span class="tg t2">Después</span><div class="knob"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14213d" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg></div></div><p class="hint">Desliza para ver el cambio. Imagen de referencia.</p></div>
+</div></header>
+
+<style>
+.mq{background:#d42a5f;color:#fff;overflow:hidden;font:600 17px Sora,sans-serif}.mq .run{animation-duration:38s}.mq .run span{padding:16px 24px}
+.stats{padding:52px 0;border-bottom:1px solid var(--line)}
+.stats .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px}
+.st b{display:block;font:800 clamp(32px,4.2vw,50px)/1.05 Sora,sans-serif;color:var(--fill);margin-bottom:8px;white-space:nowrap}.st:nth-child(even) b{color:var(--pink)}.st span{color:var(--mut);font-size:15px}
+@media(max-width:760px){.stats .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="mq" aria-hidden="true"><div class="run" id="mq"></div></div>
+<div class="stats"><div class="w">
+  <div class="st rv"><b>9</b><span>Áreas de tratamiento en un solo lugar</span></div>
+  <div class="st rv"><b>3 meses</b><span>Sin intereses, según el tratamiento</span></div>
+  <div class="st rv"><b>24–48 h</b><span>Para responder tu consulta virtual</span></div>
+  <div class="st rv"><b>4.5 mil</b><span>Personas nos siguen en Facebook</span></div>
+</div></div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.pl{display:grid;gap:12px}.pl div{padding:17px 20px;border-radius:16px;background:var(--soft);display:flex;gap:14px;align-items:center}
+.pl i{flex:none;font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#d42a5f22;color:var(--pink);font-weight:700}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="w two">
+  <div class="rv">
+    <h2>Cada mes que esperas, el problema crece</h2>
+    <p class="lead">Un diente que falta mueve a los demás. Una caries pequeña llega al nervio. Una encía que sangra puede terminar en dientes flojos. Entre antes te revisemos, más sencillo suele ser resolverlo.</p>
+    <a class="btn wa" href="#agenda">Quiero resolverlo ya</a>
+  </div>
+  <div class="pl rv" id="pains"></div>
+</div></section>
+
+<style>
+.casos{background:light-dark(#dceeff,#0f2444)}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}.cg .ba{aspect-ratio:564/620}
+.cg h3{margin:20px 0 6px}.cg p{color:var(--mut);font-size:16px;margin:0}.casos .note{font-size:14px;color:var(--mut);margin:32px 0 0}
+@media(max-width:860px){.cg{grid-template-columns:minmax(0,1fr);max-width:520px}}
+</style>
+<section class="casos" id="casos"><div class="w">
+  <div class="rv"><h2>Mira lo que puede cambiar una sonrisa</h2><p class="lead">Desliza cada foto de lado a lado.</p></div>
+  <div class="cg">
+    <div class="rv"><div data-ba><div class="ba"><img src="assets/caso1-antes.jpg" alt="Antes: Boca con dientes faltantes y dañados"><img class="af" src="assets/caso1-despues.jpg" alt="Después: Sonrisa completa y rehabilitada"><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después"><div class="bar"></div><span class="tg t1">Antes</span><span class="tg t2">Después</span><div class="knob"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14213d" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg></div></div></div><h3>Rehabilitación completa</h3><p>De dientes faltantes y dañados, a volver a comer y sonreír con confianza.</p></div>
+    <div class="rv"><div data-ba><div class="ba"><img src="assets/caso2-antes.jpg" alt="Antes: Diente frontal faltante"><img class="af" src="assets/caso2-despues.jpg" alt="Después: Dientes frontales completos"><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después"><div class="bar"></div><span class="tg t1">Antes</span><span class="tg t2">Después</span><div class="knob"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14213d" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg></div></div></div><h3>Recupera un diente frontal</h3><p>De un espacio que se nota al hablar, a una sonrisa completa otra vez.</p></div>
+    <div class="rv"><div data-ba><div class="ba"><img src="assets/caso3-antes.jpg" alt="Antes: Sonrisa con tonos desiguales"><img class="af" src="assets/caso3-despues.jpg" alt="Después: Sonrisa blanca y uniforme"><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después"><div class="bar"></div><span class="tg t1">Antes</span><span class="tg t2">Después</span><div class="knob"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#14213d" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg></div></div></div><h3>Diseño de sonrisa</h3><p>De tonos y formas desiguales, a dientes blancos, parejos y armónicos.</p></div>
+  </div>
+  <p class="note">Imágenes de referencia. El resultado depende de cada caso y se define en tu valoración.</p>
+</div></section>
+
+<style>
+.tg2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:40px 0 30px}
+.card{border-radius:22px;overflow:hidden;background:var(--soft);display:flex;flex-direction:column;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px #0a6fd688}
+.card .im{aspect-ratio:4/3;overflow:hidden;background:linear-gradient(150deg,#cfe6ff,#ffd6e2)}.card .im>*{width:100%;height:100%;object-fit:cover;object-position:50% 68%;display:block;transition:transform .6s}.card:hover .im>*{transform:scale(1.05)}
+.card .b{padding:20px;display:flex;flex-direction:column;flex:1}.card h3{margin-bottom:6px;font-size:19px}.card p{color:var(--mut);font-size:15px;flex:1;margin-bottom:12px}
+.card b{font:600 15px Sora,sans-serif;color:var(--blue)}
+.more{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.more a{padding:10px 17px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:15px}.more a:hover{border-color:var(--blue);color:var(--blue)}
+@media(max-width:1000px){.tg2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.tg2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="tratamientos"><div class="w">
+  <div class="rv"><h2>Todo lo que tu sonrisa necesita, en un solo lugar</h2><p class="lead">Elige tu tratamiento y escríbenos: te respondemos por WhatsApp.</p></div>
+  <div class="tg2" id="cards"><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Dise%C3%B1o%20de%20sonrisa" target="_blank" rel="noopener"><div class="im"><img src="assets/caso3-despues.jpg" alt="" loading="lazy"></div><div class="b"><h3>Diseño de sonrisa</h3><p>Forma, color y proporción pensados para tu cara.</p><b>Quiero información</b></div></a><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Blanqueamiento" target="_blank" rel="noopener"><div class="im"><img src="assets/caso4-despues.jpg" alt="" loading="lazy"></div><div class="b"><h3>Blanqueamiento</h3><p>Blanqueamiento profesional para aclarar el tono de tus dientes.</p><b>Quiero información</b></div></a><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Implantes" target="_blank" rel="noopener"><div class="im"><img src="assets/caso2-despues.jpg" alt="" loading="lazy"></div><div class="b"><h3>Implantes</h3><p>Reemplaza el diente que falta desde la raíz, sin tocar los de al lado.</p><b>Quiero información</b></div></a><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Ortodoncia" target="_blank" rel="noopener"><div class="im"><img src="assets/orto2.jpg" alt="" loading="lazy"></div><div class="b"><h3>Ortodoncia</h3><p>Endereza tus dientes y mejora tu mordida paso a paso.</p><b>Quiero información</b></div></a><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Pr%C3%B3tesis%20fijas" target="_blank" rel="noopener"><div class="im"><img src="assets/caso1-despues.jpg" alt="" loading="lazy"></div><div class="b"><h3>Prótesis fijas</h3><p>Coronas y puentes que no te quitas para comer ni para dormir.</p><b>Quiero información</b></div></a><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Pr%C3%B3tesis%20totales%20y%20removibles" target="_blank" rel="noopener"><div class="im"><img src="assets/removible.jpg" alt="" loading="lazy"></div><div class="b"><h3>Prótesis totales y removibles</h3><p>Vuelve a comer y hablar con seguridad si te faltan varios dientes.</p><b>Quiero información</b></div></a><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Odontolog%C3%ADa%20general" target="_blank" rel="noopener"><div class="im"><img src="assets/general.jpg" alt="" loading="lazy"></div><div class="b"><h3>Odontología general</h3><p>Revisión, limpieza y caries resueltas antes de que crezcan.</p><b>Quiero información</b></div></a><a class="card rv" href="https://wa.me/5214491165555?text=Hola%20Atenci%C3%B3n%20Dental%20Aguascalientes%2C%20me%20interesa%3A%20Enc%C3%ADas" target="_blank" rel="noopener"><div class="im"><img src="assets/encias.jpg" alt="" loading="lazy"></div><div class="b"><h3>Encías</h3><p>Atiende el sangrado y la inflamación, la base de tus dientes.</p><b>Quiero información</b></div></a></div>
+  <div class="more" id="more"><strong>También atendemos:</strong></div>
+</div></section>
+
+<style>
+.orto{background:var(--soft)}
+.stage{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:764/418;background:#000}.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}.stage img.on{opacity:1}
+.sts{display:grid;gap:10px;margin:24px 0}.sts button{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;text-align:left;background:var(--bg);border:2px solid transparent;border-radius:16px;padding:11px 14px;cursor:pointer}
+.sts i{font:800 18px Sora,sans-serif;width:44px;height:44px;border-radius:13px;background:var(--fill);color:#fff;display:grid;place-items:center}.sts strong{display:block;font:600 16px/1.3 Sora,sans-serif}.sts span span{color:var(--mut);font-size:15px}
+.sts button[aria-pressed=true]{border-color:var(--pink)}.sts button[aria-pressed=true] i{background:#d42a5f}
+.cap{font-size:14px;color:var(--mut);margin:12px 0 0}
+</style>
+<section class="orto" id="ortodoncia"><div class="w two">
+  <div class="rv"><div class="stage" id="stage"><img src="assets/orto1.jpg" alt="Antes del tratamiento: Dientes torcidos y apiñados" class=""><img src="assets/orto2.jpg" alt="Colocación de brackets: Se instalan los brackets y el arco"><img src="assets/orto3.jpg" alt="Proceso de alineación: Los dientes se van moviendo poco a poco"><img src="assets/orto4.jpg" alt="Resultado final: Una sonrisa alineada"></div><p class="cap">Secuencia ilustrativa. El tiempo de tratamiento cambia en cada paciente.</p></div>
+  <div class="rv">
+    <h2>Así se alinea tu sonrisa con ortodoncia</h2>
+    <div class="sts" id="sts"><button type="button" aria-pressed="true"><i>1</i><span><strong>Antes del tratamiento</strong><span>Dientes torcidos y apiñados</span></span></button><button type="button" aria-pressed="false"><i>2</i><span><strong>Colocación de brackets</strong><span>Se instalan los brackets y el arco</span></span></button><button type="button" aria-pressed="false"><i>3</i><span><strong>Proceso de alineación</strong><span>Los dientes se van moviendo poco a poco</span></span></button><button type="button" aria-pressed="false"><i>4</i><span><strong>Resultado final</strong><span>Una sonrisa alineada</span></span></button></div>
+    <a class="btn wa" href="#agenda" data-t="Ortodoncia">Quiero empezar mi ortodoncia</a>
+  </div>
+</div></section>
+
+<style>
+.kids{background:light-dark(#ffe3eb,#3b1a31)}.kids .lead{color:light-dark(#5b3a4c,#e8c6d6)}
+.foto{width:100%;max-width:520px;margin:0 auto;aspect-ratio:1/1.08;object-fit:cover;border-radius:26px}.kids .ticks li::before{background-color:#078dfc}
+</style>
+<section class="kids" id="ninos"><div class="w two">
+  <div class="rv">
+    <h2>Odontopediatría: también cuidamos a tus hijos</h2>
+    <p class="lead">Atendemos a niñas y niños con paciencia, para que ir al dentista sea algo normal y no un susto.</p>
+    <ul class="ticks"><li>Revisión y limpieza para dientes de leche y permanentes</li><li>Te explicamos a ti y a tu hijo qué se va a hacer</li><li>Si hay dolor o un golpe, escríbenos y lo atendemos como urgencia</li></ul>
+    <a class="btn wa" href="#agenda" data-t="Odontopediatría (niños)">Agendar a mi hijo</a>
+  </div>
+  <div class="rv"><img class="foto" src="assets/ninos.jpg" alt="Niña sonriendo durante su revisión dental" loading="lazy"></div>
+</div></section>
+
+<style>
+.offer{background:var(--fill);color:#fff}
+.ob{max-width:900px;margin:0 auto;background:var(--bg);color:var(--ink);box-shadow:0 30px 60px -34px #06366a;border-radius:28px;padding:clamp(24px,5vw,52px)}
+.ob h2{text-align:center}.ob .lead{color:var(--mut);text-align:center;margin:0 auto 30px}
+.stack{display:grid;gap:10px;margin-bottom:24px}.stack div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 18px;border-radius:14px;background:var(--soft)}
+.stack em{font:600 14px Sora,sans-serif;color:var(--pink);flex:none}
+.gar{display:flex;gap:16px;align-items:center;padding:18px;border-radius:16px;border:2px dashed var(--fill);margin-bottom:28px}.gar p{margin:0}
+.gar b{flex:none;width:56px;height:56px;border-radius:50%;background:var(--fill);color:#fff;display:grid;place-items:center;font:800 18px Sora,sans-serif}
+.small{font-size:14px;color:var(--mut);text-align:center;margin:16px 0 0}
+@media(max-width:560px){.stack div{flex-direction:column;align-items:flex-start;gap:2px}}
+</style>
+<section class="offer" id="convenios"><div class="w"><div class="ob rv">
+  <h2>Convenios y promociones de temporada</h2>
+  <p class="lead">Dinos cuál aplica para ti y lo tomamos en cuenta en tu presupuesto.</p>
+  <div class="stack" id="stack"></div>
+  <div class="gar"><b>VIP</b><p><strong>Tratamiento VIP.</strong> Termina tu tratamiento en un plazo corto o págalo en mensualidades cómodas.</p></div>
+  <div class="cta" style="justify-content:center"><a class="btn wa" data-wa="Hola Atención Dental Aguascalientes, quiero saber qué convenio o promoción aplica para mí">Preguntar por mi convenio</a></div>
+  <p class="small">Promociones sujetas al tipo de tratamiento. Pregunta por la vigencia.</p>
+</div></div></section>
+
+<style>
+.ag{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;margin-top:38px;align-items:start}
+.bk{border-radius:26px;padding:clamp(20px,3vw,34px)}.pre{background:var(--soft);border:1px solid var(--line)}
+.vir{background:var(--fill);color:#fff}.vir .how,.vir .cal span{font-weight:600}.vir h3{font-size:23px}.vir>p{color:#d3def7;font-size:15.5px}
+.bk h3{margin-bottom:8px}.pre h3{font-size:28px}.pre>p{color:var(--mut)}
+.ch{display:flex;align-items:center;justify-content:space-between;margin:18px 0 8px;font:700 18px Sora,sans-serif}
+.ch button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:20px;line-height:1}.ch button:disabled{opacity:.3;cursor:default}.vir .ch button{border-color:#fff}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}.cal span{font-size:14px;color:var(--mut);padding:4px 0}
+.cal button{height:54px;border-radius:13px;border:0;background:var(--bg);cursor:pointer;font:600 16px Sora,sans-serif;padding:0}.cal button:hover:enabled{box-shadow:inset 0 0 0 2px var(--blue)}
+.cal button:disabled{background:transparent;color:var(--mut);opacity:.45;cursor:default;font-weight:500}.cal button[aria-pressed=true]{background:#d42a5f;color:#fff}
+.vir .cal{gap:3px}.vir .cal span{color:#fff}.vir .cal button{height:44px;border-radius:10px;background:#fff;color:#14213d;font-size:15px}.vir .cal button:disabled{background:transparent;color:#fff;opacity:.65}.vir .cal button[aria-pressed=true]{background:#d42a5f;color:#fff}.vir .ch{font-size:16px}
+.fr{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:18px 0 0}.fr legend{font-weight:600;margin-bottom:8px;padding:0;font-size:15px}
+.fr label{cursor:pointer;position:relative}.fr input{position:absolute;opacity:0;inset:0}.fr span{display:block;padding:10px 17px;border-radius:999px;border:1px solid light-dark(#b9c6dc,#46557c);font-size:15px}.vir .fr span{border-color:#fff;font-weight:600}
+.fr input:checked+span{background:var(--fill);border-color:var(--fill);color:#fff}.vir .fr input:checked+span{background:#fff;border-color:#fff;color:#0879e6}.fr input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
+.fl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}.fl label,.vir .nm{display:block;font-size:15px;font-weight:600;margin:18px 0 6px}
+.bk :is(input[type=text],select){width:100%;min-height:50px;border-radius:12px;border:1px solid light-dark(#b9c6dc,#46557c);background:var(--bg);color:var(--ink);font:16px Inter,sans-serif;padding:0 14px}
+.vir input[type=text]{background:#fff;border-color:#fff;color:#14213d}.vir input::placeholder{color:#5b6784}
+.bk .btn{width:100%;margin-top:20px}.msg{min-height:24px;font-size:15px;margin:12px 0 0!important;font-weight:600;color:inherit!important}
+.how{padding:0;margin:14px 0 0;list-style:none;counter-reset:h;display:grid;gap:9px;font-size:15.5px}.how li{counter-increment:h;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px}.how li::before{content:counter(h);width:28px;height:28px;border-radius:9px;background:#fff;color:#0879e6;display:grid;place-items:center;font:700 14px Sora,sans-serif}
+@media(max-width:940px){.ag{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.fl{grid-template-columns:minmax(0,1fr)}.cal{gap:4px}.cal button{height:46px}}
+</style>
+<section id="agenda"><div class="w">
+  <div class="rv"><h2>Aparta tu cita en un minuto</h2><p class="lead">Elige el día que te queda bien. Se abre WhatsApp con tu solicitud lista y ahí te confirmamos el horario.</p></div>
+  <div class="ag">
+    <form class="bk pre" id="fp">
+      <h3>Cita presencial</h3><p style="margin:0">En la clínica, Río Rhin 328-B, Colinas del Río. Lunes a viernes de 9:00 a 19:00, sábado hasta las 15:00 y domingo hasta las 13:00.</p>
+      <div data-cal></div>
+      <fieldset class="fr" data-horas><legend>¿A qué hora prefieres?</legend></fieldset>
+      <div class="fl"><div><label for="pn">Tu nombre</label><input type="text" id="pn" autocomplete="name" placeholder="Nombre y apellido"></div><div><label for="pt">Tratamiento</label><select id="pt"></select></div></div>
+      <p class="msg" role="status"></p>
+      <a class="btn wa" target="_blank" rel="noopener">Solicitar cita por WhatsApp</a>
+    </form>
+    <form class="bk vir" id="virtual">
+      <h3>¿Prefieres que tu consulta sea virtual? Agenda por este medio</h3>
+      <ol class="how"><li>Tómate fotos sonriendo, con buena luz y de varios ángulos.</li><li>Graba un video corto mostrando todos tus dientes.</li><li>Cuéntanos qué quieres cambiar o qué te molesta.</li><li>En 24 a 48 horas recibes opciones, costos y pasos a seguir.</li></ol>
+      <div data-cal></div>
+      <fieldset class="fr"><legend>Momento preferido</legend><label><input type="radio" name="hv" value="por la mañana" checked><span>Mañana</span></label><label><input type="radio" name="hv" value="por la tarde"><span>Tarde</span></label></fieldset>
+      <label class="nm" for="vn">Tu nombre</label><input type="text" id="vn" autocomplete="name" placeholder="Nombre y apellido">
+      <p class="msg" role="status"></p>
+      <a class="btn wa" target="_blank" rel="noopener">Agendar consulta virtual</a>
+    </form>
+  </div>
+</div></section>
+
+<style>
+.eq{background:var(--soft)}
+.tm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:38px}
+.tm figure{margin:0;background:var(--bg);border-radius:22px;overflow:hidden}.tm .ph{aspect-ratio:4/5;background:linear-gradient(160deg,#cfe6ff,#ffd6e2);display:grid;place-items:center}.tm .ph img{width:100%;height:100%;object-fit:cover}.tm .ph .vac{width:38%;height:auto;opacity:.75}
+.tm figcaption{padding:18px 20px 20px}.tm strong{display:block;font:600 17px Sora,sans-serif}.tm figcaption span{color:var(--mut);font-size:15px}
+@media(max-width:900px){.tm{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+</style>
+<section class="eq" id="equipo"><div class="w">
+  <div class="rv"><h2>Sonrisas sanas, corazones felices</h2><p class="lead">En nuestro consultorio te cuidamos como familia, porque tu salud dental es nuestra mayor prioridad. Aquí todo un grupo de especialistas, doctoras y doctores se enfoca en brindarte la mejor atención, con los más altos estándares de calidad y servicio humano.</p></div>
+  <div class="tm" id="team"></div>
+</div></section>
+
+<style>
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.rg div{border-radius:22px;padding:28px;background:var(--soft)}.rg h3{margin-bottom:10px}.rg p{color:var(--mut);margin:0 0 18px}.rg b{font:600 15px Sora,sans-serif;color:var(--pink)}
+.pasos{background:var(--soft)}.pasos .rg{counter-reset:p}.pasos .rg div{background:var(--bg);position:relative;padding-top:88px}.pasos .rg p{margin:0}
+.pasos .rg div::before{counter-increment:p;content:counter(p);font:800 46px/1 Sora,sans-serif;color:var(--blue);position:absolute;left:28px;top:28px}
+@media(max-width:860px){.rg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="w">
+  <div class="rv"><h2>Lo que cuentan nuestros pacientes</h2></div>
+  <div class="rg" id="revs"></div>
+</div></section>
+<section class="pasos"><div class="w">
+  <div class="rv"><h2>Así de fácil empiezas</h2></div>
+  <div class="rg">
+    <div class="rv"><h3>Elige tu día</h3><p>Presencial o virtual, desde el calendario o directo por WhatsApp.</p></div>
+    <div class="rv"><h3>Revisamos tu caso</h3><p>Te explicamos qué tienes, tus opciones y cuánto cuesta cada una.</p></div>
+    <div class="rv"><h3>Arranca tu cambio</h3><p>Empiezas con tu convenio, promoción o mensualidades ya aplicadas.</p></div>
+  </div>
+</div></section>
+
+<style>
+.faq .w{max-width:900px}
+details{border:1px solid var(--line);border-radius:16px;margin-bottom:12px}
+summary{cursor:pointer;padding:19px 22px;font:600 17px Sora,sans-serif;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:16px}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--pink);transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 20px;margin:0;color:var(--mut)}
+</style>
+<section class="faq" id="faq"><div class="w"><h2 class="rv">Preguntas frecuentes</h2><div id="faqs"></div></div></section>
+
+<style>
+.ct{background:var(--soft)}
+.info{display:grid;gap:18px;margin:26px 0}.info div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:center}
+.info svg{width:48px;height:48px;padding:12px;border-radius:14px;background:var(--fill);color:#fff;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.info p{margin:0;font-weight:600;overflow-wrap:anywhere}.info small{color:var(--mut);display:block;font-size:15px;font-weight:400}.info a{text-decoration:none}.info a:hover{color:var(--blue)}
+.lg{background:#fff;border-radius:28px;display:grid;place-items:center;padding:24px}.lg img{width:min(100%,380px)}
+</style>
+<section class="ct" id="contacto"><div class="w two">
+  <div class="rv">
+    <h2>Estamos en Colinas del Río</h2>
+    <div class="info">
+      <div><svg viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg><p>Río Rhin 328-B, Colinas del Río<small>20010 Aguascalientes, Ags.</small></p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><p><a href="tel:+524491165555">449 116 5555</a><small>Llamadas, WhatsApp y urgencias</small></p></div>
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></svg><p>Lunes a viernes, 9:00 a 19:00<small>Sábado, 9:00 a 15:00<br>Domingo, 9:00 a 13:00</small></p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7a1.500 1.500 0 0 1 1.500-1.500H18V2h-3a5 5 0 0 0-5 5v2H7v4h3v8z"/></svg><p><a href="https://www.facebook.com/AtencionDentalAgs/" target="_blank" rel="noopener">AtencionDentalAgs</a><small>Facebook</small></p></div>
+      <div><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg><p><a href="https://www.instagram.com/atencion_dental_aguascalientes/" target="_blank" rel="noopener">@atencion_dental_aguascalientes</a><small>Instagram</small></p></div>
+    </div>
+    <a class="btn ghost" href="https://maps.google.com/maps?cid=15813179737547257169" target="_blank" rel="noopener">Cómo llegar en Google Maps</a>
+  </div>
+  <div class="lg rv"><img src="assets/logo.jpg" alt="Logo de Atención Dental Aguascalientes"></div>
+</div></section>
+
+<style>
+.fin{background:var(--grad);color:#fff;text-align:center}.fin .lead{color:#fff;margin:0 auto 28px}.fin .btn{background:#fff;color:var(--navy)}
+footer{background:var(--bg);color:var(--mut);padding:36px 0 104px;font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#1fae5f;display:grid;place-items:center;animation:pu 2.4s infinite}
+@keyframes pu{0%{box-shadow:0 0 0 0 #1fae5f88}70%,100%{box-shadow:0 0 0 18px #1fae5f00}}
+</style>
+<section class="fin"><div class="w rv">
+  <h2>Tu sonrisa no puede esperar otro año</h2>
+  <p class="lead">Aprovecha los convenios y la promoción de temporada. Agenda tu cita, pide una urgencia o haznos tus preguntas.</p>
+  <a class="btn" data-wa="Hola Atención Dental Aguascalientes, quiero agendar una cita">Escribir por WhatsApp</a>
+</div></section>
+<footer><div class="w"><span>© 2026 Atención Dental Aguascalientes</span><span>Río Rhin 328-B, Colinas del Río</span></div></footer>
+<a class="fab" data-wa="Hola Atención Dental Aguascalientes, quiero información" aria-label="Escribir por WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+/* ===== DATOS QUE SE EDITAN ===== */
+const TEL='5214491165555';
+// Equipo: cuando la clínica mande los datos, llena nombre, cargo y foto (ej. 'assets/dra-ana.jpg')
+const EQUIPO=[
+ {nombre:'',cargo:'',foto:''},
+ {nombre:'',cargo:'',foto:''},
+ {nombre:'',cargo:'',foto:''},
+ {nombre:'',cargo:'',foto:''}
+];
+// Días cerrados en el calendario: 0 domingo, 1 lunes ... 6 sábado. Ejemplo: [0]
+const CERRADO=[];
+// Horario por día [abre, cierra], de domingo a sábado
+const HORARIO=[[9,13],[9,19],[9,19],[9,19],[9,19],[9,19],[9,15]];
+/* =============================== */
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=t=>`https://wa.me/${TEL}?text=${encodeURIComponent(t)}`;
+$$('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+
+const loop=(id,a,n)=>{const h=Array(n).fill(a).flat().map(t=>`<span>${t}</span>`).join('');$(id).innerHTML=h+h.replaceAll('<span','<span aria-hidden="true"')};
+loop('#promo',['Da ese cambio en tu sonrisa y en tu salud ❤️‍🩹','Convenio para trabajadores de Nissan y Uber 💯','Convenio con la Tarjeta Aguascalientes, entre otros 🫶','Promoción en algunos tratamientos si nos permites grabar video y tomar fotos 🦷','Descuento de temporada y 3 meses sin intereses (depende del tratamiento) 🎁','Agenda una cita · Urgencias · Consultas y preguntas 🔊'],1);
+loop('#mq',['Blanqueamiento','Diseño de sonrisa','Prótesis fijas','Implantes','Prótesis totales y removibles','Odontología general','Ortodoncia','Encías','Odontopediatría'],2);
+
+$('#pains').innerHTML=['Te tapas la boca al reír o evitas las fotos','Te faltan dientes y ya no masticas igual','Tus dientes están chuecos o amarillos','Te sangran las encías al cepillarte','Te duele una muela y lo vas dejando pasar'].map(t=>`<div><i>✕</i><span>${t}</span></div>`).join('');
+
+$$('[data-ba]').forEach(e=>{
+ const b=e.querySelector('.ba'),r=b.querySelector('input');r.addEventListener('input',()=>b.style.setProperty('--p',r.value+'%'))});
+
+$('#more').insertAdjacentHTML('beforeend',['Odontopediatría','Endodoncia','Extracciones y cirugías','Emergencias'].map(t=>`<a href="${wa('Hola Atención Dental Aguascalientes, me interesa: '+t)}" target="_blank" rel="noopener">${t}</a>`).join(''));
+
+let cur=0;const go=i=>{cur=i;$$('#stage img').forEach((e,k)=>e.classList.toggle('on',k===i));$$('#sts button').forEach((e,k)=>e.setAttribute('aria-pressed',k===i))};go(0);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const tick=calm?0:setInterval(()=>go((cur+1)%4),2200);
+$$('#sts button').forEach((b,i)=>b.addEventListener('click',()=>{clearInterval(tick);go(i)}));
+
+$('#stack').innerHTML=[['Trabajadores de Nissan','Convenio'],['Trabajadores de Uber','Convenio'],['Tarjeta Aguascalientes','Convenio'],['Descuento de temporada','Promoción'],['3 meses sin intereses','Según tratamiento'],['Si nos permites grabar video y tomar fotos','Algunos tratamientos']].map(([a,b])=>`<div><span>${a}</span><em>${b}</em></div>`).join('');
+
+$('#team').innerHTML=EQUIPO.map(p=>`<figure class="rv"><div class="ph">${p.foto?`<img src="${p.foto}" alt="${p.nombre}">`:'<img class="vac" src="assets/diente.png" alt="">'}</div><figcaption><strong>${p.nombre||'Nombre y apellido'}</strong><span>${p.cargo||'Especialidad'}</span></figcaption></figure>`).join('');
+
+$('#revs').innerHTML=[['Años volviendo a la misma clínica','Adriana lleva años atendiéndose aquí y destaca la calidad de los productos que se usan.','Adriana'],['Vino con su hermana y se quedaron los dos','Kevinn cuenta que ambos decidieron tratarse aquí y que el resultado lo sorprendió.','Kevinn'],['Exigente y satisfecha','Rosa se dejó asesorar, resolvió su problema y hoy recomienda la clínica a sus amigos.','Rosa']].map(([h,p,n])=>`<div class="rv"><h3>${h}</h3><p>${p}</p><b>${n}, paciente</b></div>`).join('');
+
+$('#faqs').innerHTML=[
+ ['¿Cómo funciona la consulta virtual?','Eliges un día, nos mandas por WhatsApp fotos, un video corto y lo que quieres cambiar. En 24 a 48 horas recibes opciones de tratamiento, costos y el proceso a seguir.'],
+ ['¿Con quién tienen convenio?','Con trabajadores de Nissan y de Uber, y con la Tarjeta Aguascalientes, entre otros. Escríbenos y te decimos si el tuyo aplica.'],
+ ['¿Los 3 meses sin intereses son para todo?','Depende del tratamiento. Te lo confirmamos junto con tu presupuesto, antes de empezar.'],
+ ['¿Atienden a niños?','Sí, tenemos odontopediatría para niñas y niños.'],
+ ['¿Atienden urgencias?','Sí. Escríbenos o llama al 449 116 5555 y cuéntanos qué pasó.'],
+ ['¿Qué días y horas atienden?','Los 7 días: lunes a viernes de 9:00 a 19:00, sábado de 9:00 a 15:00 y domingo de 9:00 a 13:00.'],
+ ['¿Dónde están?','En Río Rhin 328-B, Colinas del Río, 20010 Aguascalientes, Ags.']
+].map(([q,a])=>`<details class="rv"><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* Calendarios */
+$('#pt').innerHTML=['Valoración general','Blanqueamiento','Diseño de sonrisa','Prótesis fijas','Implantes','Prótesis totales y removibles','Odontología general','Ortodoncia','Encías','Odontopediatría (niños)','Tengo una urgencia'].map(t=>`<option>${t}</option>`).join('');
+$$('[data-t]').forEach(a=>a.addEventListener('click',()=>{$('#pt').value=a.dataset.t;$('#pt').dispatchEvent(new Event('change',{bubbles:true}))}));
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],DIA=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+const now=new Date(),hoy=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const largo=d=>`${DIA[d.getDay()]} ${d.getDate()} de ${MES[d.getMonth()]}`;
+const setup=(form,texto)=>{
+ let off=0,sel=null;const box=form.querySelector('[data-cal]'),msg=form.querySelector('.msg'),btn=form.querySelector('.btn');
+ const hs=form.querySelector('[data-horas]');
+ const horas=()=>{const [a,c]=HORARIO[sel?sel.getDay():1],v=+(hs?.querySelector('input:checked')?.dataset.h||a);
+  if(hs){hs.querySelectorAll('label').forEach(l=>l.remove());hs.insertAdjacentHTML('beforeend',Array.from({length:c-a},(_,i)=>a+i).map(h=>`<label><input type="radio" name="hp" data-h="${h}" value="a las ${h}:00" ${h===(v<c?v:a)?'checked':''}><span>${h}:00</span></label>`).join(''))}
+  else{const t=form.querySelector('[value="por la tarde"]'),no=c<=13;t.disabled=no;t.parentNode.hidden=no;if(no)form.querySelector('[value="por la mañana"]').checked=true}};
+ const upd=()=>{const m=form.querySelector('.fr input:checked').value,n=form.querySelector('input[type=text]').value.trim();btn.href=sel?wa(texto(largo(sel),m,n)):'#';if(sel)msg.textContent=`Elegiste: ${largo(sel)}, ${m}.`};
+ const draw=()=>{const f=new Date(hoy.getFullYear(),hoy.getMonth()+off,1),y=f.getFullYear(),m=f.getMonth(),n=new Date(y,m+1,0).getDate(),g=(f.getDay()+6)%7;
+  box.innerHTML=`<div class="ch"><button type="button" aria-label="Mes anterior" ${off?'':'disabled'}>‹</button><span>${MES[m][0].toUpperCase()+MES[m].slice(1)} ${y}</span><button type="button" aria-label="Mes siguiente" ${off<3?'':'disabled'}>›</button></div><div class="cal">${['L','M','M','J','V','S','D'].map(d=>`<span>${d}</span>`).join('')}${'<i></i>'.repeat(g)}${Array.from({length:n},(_,i)=>{const d=new Date(y,m,i+1);return `<button type="button" data-d="${i+1}" aria-label="${largo(d)}" aria-pressed="${!!sel&&+sel===+d}" ${d<=hoy||CERRADO.includes(d.getDay())?'disabled':''}>${i+1}</button>`}).join('')}</div>`;
+  const [a,b]=box.querySelectorAll('.ch button');a.onclick=()=>{off--;draw()};b.onclick=()=>{off++;draw()};
+  box.querySelectorAll('.cal button').forEach(e=>e.onclick=()=>{sel=new Date(y,m,+e.dataset.d);box.querySelectorAll('.cal button').forEach(o=>o.setAttribute('aria-pressed',o===e));horas();upd()})};
+ draw();horas();upd();form.addEventListener('input',upd);form.addEventListener('change',upd);form.addEventListener('submit',e=>e.preventDefault());
+ btn.addEventListener('click',e=>{if(!sel){e.preventDefault();msg.textContent='Primero elige un día en el calendario.';box.scrollIntoView({block:'center'})}});
+};
+setup($('#fp'),(d,m,n)=>`Hola Atención Dental Aguascalientes${n?', soy '+n:''}. Quiero una cita PRESENCIAL el ${d} ${m}. Motivo: ${$('#pt').value}. ¿Me confirman el horario?`);
+setup($('#virtual'),(d,m,n)=>`Hola Atención Dental Aguascalientes${n?', soy '+n:''}. Quiero una consulta VIRTUAL el ${d} ${m}. Les envío mis fotos, un video corto y lo que quiero cambiar.`);
+
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}},{threshold:.1});
+$$('.rv').forEach(e=>io.observe(e));
+
+const hb=$('.hero .ba'),hr=hb.querySelector('input');let auto=!calm,t=0;
+['pointerdown','keydown'].forEach(v=>hr.addEventListener(v,()=>auto=false));
+const mov=()=>{if(!auto)return;t+=.012;const v=50+32*Math.sin(t);hb.style.setProperty('--p',v+'%');hr.value=v;requestAnimationFrame(mov)};if(auto)setTimeout(mov,1200);
+}
+</script>
+</body>
+</html>
